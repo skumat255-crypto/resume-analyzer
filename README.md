@@ -2,6 +2,8 @@
 
 A Streamlit resume analyzer that compares a PDF or DOCX resume with a job description. It reports matched and missing skills, role ideas, learning topics, resume tips, and a simple score.
 
+**Live dashboard:** [Open Resume Lens](https://resume-analyzer-uzkhupjwssubnejwrb5jaa.streamlit.app/)
+
 ## Run locally
 
 ```bash
